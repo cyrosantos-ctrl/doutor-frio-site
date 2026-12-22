@@ -1,7 +1,7 @@
-:HL["/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","style"]
+:HL["/doutor-frio-site/_next/static/chunks/0a0ktmi7d7ql3.css","style"]
 :HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doutor-frio-site/produtos/lamina-900.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"lamina-p-estilete","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262240,"c":"$Q2"}]]
-0:{"b":"Rxs1p00MNw2rMbaI6k21u","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"kAAw8EobDwjGDM1pkRjQ1","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

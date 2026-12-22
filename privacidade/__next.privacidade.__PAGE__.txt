@@ -1,64 +1,66 @@
 1:"$Sreact.fragment"
 3:"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js"
-4:"/doutor-frio-site/_next/static/chunks/3thwp42hy_okc.js"
-5:"/doutor-frio-site/_next/static/chunks/2gus619g24o8i.js"
+4:"/doutor-frio-site/_next/static/chunks/353ih7p9s_tt2.js"
+5:"/doutor-frio-site/_next/static/chunks/0rgycoado3u8f.js"
 6:"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js"
-7:I[2971,["$3","$4","$5","$6"],"default"]
-8:I[39756,["$3","$4","$5","$6"],"default"]
-9:I[37457,["$3","$4","$5","$6"],"default"]
-a:I[70548,["$3","$4","$5","$6"],"default"]
-b:I[22016,["$3","$4","$5","$6"],""]
-c:I[13642,["$3","$4","$5","$6"],"default"]
-d:I[89437,["$3","$4","$5","$6"],"default"]
-e:I[13064,["$3","$4","$5","$6"],"default"]
-f:I[52425,["$3","$4","$5","$6"],"default"]
-21:"ViewportBoundary"
-22:I[97367,["$3","$4","$5","$6"],"$21"]
-23:"MetadataBoundary"
-24:I[97367,["$3","$4","$5","$6"],"$23"]
-25:"$Sreact.suspense"
-:HL["/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","style"]
-2:T489,{"@context":"https://schema.org","@type":["Store","HVACBusiness"],"@id":"https://cyrosantos-ctrl.github.io/doutor-frio-site/#empresa","name":"Doutor Frio Ar Condicionado","url":"https://cyrosantos-ctrl.github.io/doutor-frio-site","logo":"https://cyrosantos-ctrl.github.io/doutor-frio-site/logo.png","image":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg","description":"Loja especializada em materiais, ferramentas, peças e acessórios para instaladores e técnicos de refrigeração e climatização. Serviços de instalação, manutenção e higienização de ar-condicionado.","address":{"@type":"PostalAddress","streetAddress":"Rua Goiás, 2212","addressLocality":"Divinópolis","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Divinópolis"},"sameAs":["https://www.instagram.com/doutorfrioarcondicionado/"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","name":"Comercial — Materiais (Major)","telephone":"+5537999814214","availableLanguage":"pt-BR"},{"@type":"ContactPoint","contactType":"customer service","name":"Serviços (Lucas)","telephone":"+5537999122450","availableLanguage":"pt-BR"}]}11:X
-14:X
-14:C
-15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"wrap max-w-3xl py-12 prose-df text-[17px]","children":[["$","p",null,{"className":"eyebrow","children":"Lei Geral de Proteção de Dados (Lei 13.709/2018)"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Política de privacidade"}],["$","p",null,{"className":"text-sm text-mute","children":"Versão inicial — revisar com o responsável pela empresa antes da publicação."}],["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"1. Quem somos"}],["$","p",null,{"children":["Doutor Frio Ar Condicionado",", ","Rua Goiás, 2212 – Ipiranga, Divinópolis – MG",". Contatos: materiais ","(37) 99981-4214","; serviços ","(37) 99912-2450","."]}],["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"2. Dados que o site coleta"}],["$","p",null,{"children":[["$","b",null,{"children":"O site não possui cadastro e não envia seus dados para servidores da Doutor Frio."}]," A lista de materiais, os favoritos, as listas salvas e o histórico ficam armazenados somente no seu navegador (armazenamento local), e você pode apagá-los a qualquer momento nas páginas “Minha lista” e “Espaço do instalador” ou limpando os dados do navegador."]}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}],null,"$L1f"]}],"p":"$@20","v":null,"s":"$11"}}]]
-12:[["children",{"s":"privacidade","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","precedence":"next"}],["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/doutor-frio-site/_next/static/chunks/3thwp42hy_okc.js","async":true}],["$","script","script-2",{"src":"/doutor-frio-site/_next/static/chunks/2gus619g24o8i.js","async":true}],["$","script","script-3",{"src":"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"p8rHea_variable","children":["$","body",null,{"className":"min-h-dvh flex flex-col antialiased","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L7",null,{}],["$","main",null,{"id":"conteudo","className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","section",null,{"className":"wrap py-20 max-w-xl text-center","children":[["$","p",null,{"className":"eyebrow","children":"Página não encontrada"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Esse endereço esfriou."}],["$","p",null,{"className":"text-mute mt-3","children":"Procure o produto direto pelo nome, código ou medida:"}],["$","div",null,{"className":"mt-6 text-left","children":["$","$La",null,{}]}],["$","$Lb",null,{"href":"/catalogo/","className":"btn btn-navy mt-8","children":"Ir para o catálogo"}]]}],[]]}]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#053284"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacidade e LGPD · Doutor Frio"}],["$","meta","1",{"name":"description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}],["$","meta","2",{"name":"keywords","content":"loja de refrigeração Divinópolis,materiais para instalador de ar-condicionado,peças para ar-condicionado Divinópolis,ferramentas para refrigeração,tubo de cobre para ar-condicionado,gás refrigerante,instalação de ar-condicionado Divinópolis,manutenção de ar-condicionado Divinópolis,higienização de ar-condicionado"}],["$","link","3",{"rel":"canonical","href":"https://cyrosantos-ctrl.github.io/doutor-frio-site/privacidade/"}],["$","meta","4",{"property":"og:title","content":"Privacidade e LGPD · Doutor Frio"}],["$","meta","5",{"property":"og:description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36"]}]}],null]}],"$L37"]}],"p":"$@38","v":null,"s":"$11"}},"u":"$@39","b":"Rxs1p00MNw2rMbaI6k21u"}
-3a:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
-3c:I[27201,["$3","$4","$5","$6"],"IconMark"]
-16:["$","p",null,{"children":"Quando você envia uma lista ou um formulário, o site apenas abre o WhatsApp com a mensagem pronta. Os dados digitados (nome, telefone, cidade, bairro, descrição) só chegam à Doutor Frio se você enviar a mensagem pelo WhatsApp. A partir daí, o tratamento segue as regras do WhatsApp e o atendimento da empresa."}]
-17:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"3. Cookies e medição de audiência"}]
-18:["$","p",null,{"children":"No momento, o site não utiliza ferramentas de rastreamento. Se forem ativadas (por exemplo, Google Analytics ou Meta Pixel), um aviso pedirá o seu consentimento antes de qualquer coleta, e você poderá recusar."}]
-19:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"4. Finalidade"}]
-1a:["$","p",null,{"children":"Responder solicitações de orçamento de materiais e de serviços. Não vendemos nem compartilhamos dados pessoais com terceiros para fins de publicidade."}]
-1b:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"5. Seus direitos"}]
-1c:["$","p",null,{"children":"Você pode pedir acesso, correção ou exclusão dos seus dados tratados pela empresa pelos contatos acima."}]
-1d:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"6. Serviços de terceiros"}]
-1e:["$","p",null,{"children":"A página de contato exibe um mapa do Google Maps e os links abrem o WhatsApp e o Instagram, que têm suas próprias políticas de privacidade."}]
-1f:["$","$L3a",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
-26:["$","meta","6",{"property":"og:site_name","content":"Doutor Frio"}]
-27:["$","meta","7",{"property":"og:locale","content":"pt_BR"}]
-28:["$","meta","8",{"property":"og:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
-29:["$","meta","9",{"property":"og:image:width","content":"1200"}]
-2a:["$","meta","10",{"property":"og:image:height","content":"630"}]
-2b:["$","meta","11",{"property":"og:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
-2c:["$","meta","12",{"property":"og:type","content":"website"}]
-2d:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2e:["$","meta","14",{"name":"twitter:title","content":"Privacidade e LGPD · Doutor Frio"}]
-2f:["$","meta","15",{"name":"twitter:description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}]
-30:["$","meta","16",{"name":"twitter:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
-31:["$","meta","17",{"name":"twitter:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
-32:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-33:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-34:["$","link","20",{"rel":"icon","href":"/doutor-frio-site/favicon.png"}]
-35:["$","link","21",{"rel":"apple-touch-icon","href":"/doutor-frio-site/favicon.png"}]
-36:["$","$L3c","22",{}]
-37:["$","meta",null,{"name":"next-size-adjust","content":""}]
-11:300
-3b:null
-39:true
-11:C
-13:"$undefined"
-10:"$undefined"
-38:"$undefined"
-20:"$undefined"
+7:"/doutor-frio-site/_next/static/chunks/28txaqiitfg_y.js"
+8:I[2971,["$3","$4","$5","$6","$7"],"default"]
+9:I[39756,["$3","$4","$5","$6","$7"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7"],"default"]
+b:I[70548,["$3","$4","$5","$6","$7"],"default"]
+c:I[22016,["$3","$4","$5","$6","$7"],""]
+d:I[13642,["$3","$4","$5","$6","$7"],"default"]
+e:I[89437,["$3","$4","$5","$6","$7"],"default"]
+f:I[13064,["$3","$4","$5","$6","$7"],"default"]
+10:I[52425,["$3","$4","$5","$6","$7"],"default"]
+22:"ViewportBoundary"
+23:I[97367,["$3","$4","$5","$6","$7"],"$22"]
+24:"MetadataBoundary"
+25:I[97367,["$3","$4","$5","$6","$7"],"$24"]
+26:"$Sreact.suspense"
+:HL["/doutor-frio-site/_next/static/chunks/0a0ktmi7d7ql3.css","style"]
+2:T489,{"@context":"https://schema.org","@type":["Store","HVACBusiness"],"@id":"https://cyrosantos-ctrl.github.io/doutor-frio-site/#empresa","name":"Doutor Frio Ar Condicionado","url":"https://cyrosantos-ctrl.github.io/doutor-frio-site","logo":"https://cyrosantos-ctrl.github.io/doutor-frio-site/logo.png","image":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg","description":"Loja especializada em materiais, ferramentas, peças e acessórios para instaladores e técnicos de refrigeração e climatização. Serviços de instalação, manutenção e higienização de ar-condicionado.","address":{"@type":"PostalAddress","streetAddress":"Rua Goiás, 2212","addressLocality":"Divinópolis","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Divinópolis"},"sameAs":["https://www.instagram.com/doutorfrioarcondicionado/"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","name":"Comercial — Materiais (Major)","telephone":"+5537999814214","availableLanguage":"pt-BR"},{"@type":"ContactPoint","contactType":"customer service","name":"Serviços (Lucas)","telephone":"+5537999122450","availableLanguage":"pt-BR"}]}12:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"wrap max-w-3xl py-12 prose-df text-[17px]","children":[["$","p",null,{"className":"eyebrow","children":"Lei Geral de Proteção de Dados (Lei 13.709/2018)"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Política de privacidade"}],["$","p",null,{"className":"text-sm text-mute","children":"Versão inicial — revisar com o responsável pela empresa antes da publicação."}],["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"1. Quem somos"}],["$","p",null,{"children":["Doutor Frio Ar Condicionado",", ","Rua Goiás, 2212 – Ipiranga, Divinópolis – MG",". Contatos: materiais ","(37) 99981-4214","; serviços ","(37) 99912-2450","."]}],["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"2. Dados que o site coleta"}],["$","p",null,{"children":[["$","b",null,{"children":"O site não possui cadastro e não envia seus dados para servidores da Doutor Frio."}]," A lista de materiais, os favoritos, as listas salvas e o histórico ficam armazenados somente no seu navegador (armazenamento local), e você pode apagá-los a qualquer momento nas páginas “Minha lista” e “Espaço do instalador” ou limpando os dados do navegador."]}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}],null,"$L20"]}],"p":"$@21","v":null,"s":"$12"}}]]
+13:[["children",{"s":"privacidade","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doutor-frio-site/_next/static/chunks/0a0ktmi7d7ql3.css","precedence":"next"}],["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/doutor-frio-site/_next/static/chunks/353ih7p9s_tt2.js","async":true}],["$","script","script-2",{"src":"/doutor-frio-site/_next/static/chunks/0rgycoado3u8f.js","async":true}],["$","script","script-3",{"src":"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js","async":true}],["$","script","script-4",{"src":"/doutor-frio-site/_next/static/chunks/28txaqiitfg_y.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"p8rHea_variable","children":["$","body",null,{"className":"min-h-dvh flex flex-col antialiased","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L8",null,{}],["$","main",null,{"id":"conteudo","className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","section",null,{"className":"wrap py-20 max-w-xl text-center","children":[["$","p",null,{"className":"eyebrow","children":"Página não encontrada"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Esse endereço esfriou."}],["$","p",null,{"className":"text-mute mt-3","children":"Procure o produto direto pelo nome, código ou medida:"}],["$","div",null,{"className":"mt-6 text-left","children":["$","$Lb",null,{}]}],["$","$Lc",null,{"href":"/catalogo/","className":"btn btn-navy mt-8","children":"Ir para o catálogo"}]]}],[]]}]}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#053284"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacidade e LGPD · Doutor Frio"}],["$","meta","1",{"name":"description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}],["$","meta","2",{"name":"keywords","content":"loja de refrigeração Divinópolis,materiais para instalador de ar-condicionado,peças para ar-condicionado Divinópolis,ferramentas para refrigeração,tubo de cobre para ar-condicionado,gás refrigerante,instalação de ar-condicionado Divinópolis,manutenção de ar-condicionado Divinópolis,higienização de ar-condicionado"}],["$","link","3",{"rel":"canonical","href":"https://cyrosantos-ctrl.github.io/doutor-frio-site/privacidade/"}],["$","meta","4",{"property":"og:title","content":"Privacidade e LGPD · Doutor Frio"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38"]}]}],null]}],"$L39"]}],"p":"$@3a","v":null,"s":"$12"}},"u":"$@3b","b":"kAAw8EobDwjGDM1pkRjQ1"}
+3c:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+3e:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+17:["$","p",null,{"children":"Quando você envia uma lista ou um formulário, o site apenas abre o WhatsApp com a mensagem pronta. Os dados digitados (nome, telefone, cidade, bairro, descrição) só chegam à Doutor Frio se você enviar a mensagem pelo WhatsApp. A partir daí, o tratamento segue as regras do WhatsApp e o atendimento da empresa."}]
+18:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"3. Cookies e medição de audiência"}]
+19:["$","p",null,{"children":"No momento, o site não utiliza ferramentas de rastreamento. Se forem ativadas (por exemplo, Google Analytics ou Meta Pixel), um aviso pedirá o seu consentimento antes de qualquer coleta, e você poderá recusar."}]
+1a:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"4. Finalidade"}]
+1b:["$","p",null,{"children":"Responder solicitações de orçamento de materiais e de serviços. Não vendemos nem compartilhamos dados pessoais com terceiros para fins de publicidade."}]
+1c:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"5. Seus direitos"}]
+1d:["$","p",null,{"children":"Você pode pedir acesso, correção ou exclusão dos seus dados tratados pela empresa pelos contatos acima."}]
+1e:["$","h2",null,{"className":"font-extrabold text-xl mt-8","children":"6. Serviços de terceiros"}]
+1f:["$","p",null,{"children":"A página de contato exibe um mapa do Google Maps e os links abrem o WhatsApp e o Instagram, que têm suas próprias políticas de privacidade."}]
+20:["$","$L3c",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@3d"}]}]
+27:["$","meta","5",{"property":"og:description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}]
+28:["$","meta","6",{"property":"og:site_name","content":"Doutor Frio"}]
+29:["$","meta","7",{"property":"og:locale","content":"pt_BR"}]
+2a:["$","meta","8",{"property":"og:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+2b:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+2c:["$","meta","10",{"property":"og:image:height","content":"630"}]
+2d:["$","meta","11",{"property":"og:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+2e:["$","meta","12",{"property":"og:type","content":"website"}]
+2f:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+30:["$","meta","14",{"name":"twitter:title","content":"Privacidade e LGPD · Doutor Frio"}]
+31:["$","meta","15",{"name":"twitter:description","content":"Como o site da Doutor Frio trata dados pessoais (LGPD)."}]
+32:["$","meta","16",{"name":"twitter:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+33:["$","meta","17",{"name":"twitter:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+34:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+35:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+36:["$","link","20",{"rel":"icon","href":"/doutor-frio-site/favicon.png"}]
+37:["$","link","21",{"rel":"apple-touch-icon","href":"/doutor-frio-site/favicon.png"}]
+38:["$","$L3e","22",{}]
+39:["$","meta",null,{"name":"next-size-adjust","content":""}]
+12:300
+3d:null
+3b:true
+12:C
+14:"$undefined"
+11:"$undefined"
+3a:"$undefined"
+21:"$undefined"
