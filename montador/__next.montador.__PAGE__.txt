@@ -1,28 +1,57 @@
-2:"$Sreact.fragment"
+1:"$Sreact.fragment"
 3:"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js"
-4:"/doutor-frio-site/_next/static/chunks/0wh1b63b90czs.js"
-5:"/doutor-frio-site/_next/static/chunks/3mqghjr_fcwmw.js"
-6:I[39756,["$3","$4","$5"],"default"]
-7:I[37457,["$3","$4","$5"],"default"]
-c:"$Sreact.suspense"
-d:"/doutor-frio-site/_next/static/chunks/3jyat8fnjp4x2.js"
-e:I[20674,["$3","$4","$5","$d"],"default"]
-f:I[97367,["$3","$4","$5"],"OutletBoundary"]
-12:"ViewportBoundary"
-13:I[97367,["$3","$4","$5"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$3","$4","$5"],"$14"]
-16:I[27201,["$3","$4","$5"],"IconMark"]
-9:X
-9:C
-a:X
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"bg-navy text-white","children":["$","div",null,{"className":"wrap py-10","children":[["$","p",null,{"className":"eyebrow","children":"Montador de listas"}],["$","h1",null,{"className":"h-display text-4xl sm:text-5xl mt-2","children":"Monte os materiais do seu próximo serviço"}],["$","p",null,{"className":"mt-2 text-white/80 max-w-2xl","children":"Escolha o serviço, marque o que vai usar e mande tudo para a sua lista. Você confirma medidas e quantidades — o site não define bitolas por BTUs."}]]}]}],["$","section",null,{"className":"wrap py-8 min-h-[100dvh]","children":["$","$c",null,{"children":["$","$Le",null,{}]}]}]],[["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/3jyat8fnjp4x2.js","async":true}]],["$","$Lf",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
-1:[["children",{"s":"montador","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#053284"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Monte os materiais do seu próximo serviço · Doutor Frio"}],["$","meta","1",{"name":"description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}],["$","meta","2",{"name":"keywords","content":"loja de refrigeração Divinópolis,materiais para instalador de ar-condicionado,peças para ar-condicionado Divinópolis,ferramentas para refrigeração,tubo de cobre para ar-condicionado,gás refrigerante,instalação de ar-condicionado Divinópolis,manutenção de ar-condicionado Divinópolis,higienização de ar-condicionado"}],["$","link","3",{"rel":"canonical","href":"https://cyrosantos-ctrl.github.io/doutor-frio-site/montador/"}],["$","meta","4",{"property":"og:title","content":"Monte os materiais do seu próximo serviço · Doutor Frio"}],["$","meta","5",{"property":"og:description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}],["$","meta","6",{"property":"og:site_name","content":"Doutor Frio"}],["$","meta","7",{"property":"og:locale","content":"pt_BR"}],["$","meta","8",{"property":"og:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Monte os materiais do seu próximo serviço · Doutor Frio"}],["$","meta","15",{"name":"twitter:description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}],["$","meta","16",{"name":"twitter:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}],["$","meta","17",{"name":"twitter:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/doutor-frio-site/favicon.png"}],["$","link","21",{"rel":"apple-touch-icon","href":"/doutor-frio-site/favicon.png"}],["$","$L16","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"u":"$@18","b":"gGvVw7uaQgT9ivA5kQ_ux"}
-10:null
-18:true
-a:300
-a:C
-8:"$undefined"
-17:"$undefined"
-11:"$undefined"
+4:"/doutor-frio-site/_next/static/chunks/3thwp42hy_okc.js"
+5:"/doutor-frio-site/_next/static/chunks/2gus619g24o8i.js"
+6:"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js"
+7:I[2971,["$3","$4","$5","$6"],"default"]
+8:I[39756,["$3","$4","$5","$6"],"default"]
+9:I[37457,["$3","$4","$5","$6"],"default"]
+a:I[70548,["$3","$4","$5","$6"],"default"]
+b:I[22016,["$3","$4","$5","$6"],""]
+c:I[13642,["$3","$4","$5","$6"],"default"]
+d:I[89437,["$3","$4","$5","$6"],"default"]
+e:I[13064,["$3","$4","$5","$6"],"default"]
+f:I[52425,["$3","$4","$5","$6"],"default"]
+16:"$Sreact.suspense"
+17:"/doutor-frio-site/_next/static/chunks/0vaeo0c15rmvo.js"
+18:I[20674,["$3","$4","$5","$6","$17"],"default"]
+19:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+1c:"ViewportBoundary"
+1d:I[97367,["$3","$4","$5","$6"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$3","$4","$5","$6"],"$1e"]
+:HL["/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","style"]
+2:T489,{"@context":"https://schema.org","@type":["Store","HVACBusiness"],"@id":"https://cyrosantos-ctrl.github.io/doutor-frio-site/#empresa","name":"Doutor Frio Ar Condicionado","url":"https://cyrosantos-ctrl.github.io/doutor-frio-site","logo":"https://cyrosantos-ctrl.github.io/doutor-frio-site/logo.png","image":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg","description":"Loja especializada em materiais, ferramentas, peças e acessórios para instaladores e técnicos de refrigeração e climatização. Serviços de instalação, manutenção e higienização de ar-condicionado.","address":{"@type":"PostalAddress","streetAddress":"Rua Goiás, 2212","addressLocality":"Divinópolis","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Divinópolis"},"sameAs":["https://www.instagram.com/doutorfrioarcondicionado/"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","name":"Comercial — Materiais (Major)","telephone":"+5537999814214","availableLanguage":"pt-BR"},{"@type":"ContactPoint","contactType":"customer service","name":"Serviços (Lucas)","telephone":"+5537999122450","availableLanguage":"pt-BR"}]}11:X
+14:X
+14:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"bg-navy text-white","children":["$","div",null,{"className":"wrap py-10","children":[["$","p",null,{"className":"eyebrow","children":"Montador de listas"}],["$","h1",null,{"className":"h-display text-4xl sm:text-5xl mt-2","children":"Monte os materiais do seu próximo serviço"}],["$","p",null,{"className":"mt-2 text-white/80 max-w-2xl","children":"Escolha o serviço, marque o que vai usar e mande tudo para a sua lista. Você confirma medidas e quantidades — o site não define bitolas por BTUs."}]]}]}],["$","section",null,{"className":"wrap py-8 min-h-[100dvh]","children":["$","$16",null,{"children":["$","$L18",null,{}]}]}]],[["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/0vaeo0c15rmvo.js","async":true}]],["$","$L19",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$11"}}]]
+12:[["children",{"s":"montador","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","precedence":"next"}],["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/doutor-frio-site/_next/static/chunks/3thwp42hy_okc.js","async":true}],["$","script","script-2",{"src":"/doutor-frio-site/_next/static/chunks/2gus619g24o8i.js","async":true}],["$","script","script-3",{"src":"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"p8rHea_variable","children":["$","body",null,{"className":"min-h-dvh flex flex-col antialiased","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L7",null,{}],["$","main",null,{"id":"conteudo","className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","section",null,{"className":"wrap py-20 max-w-xl text-center","children":[["$","p",null,{"className":"eyebrow","children":"Página não encontrada"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Esse endereço esfriou."}],["$","p",null,{"className":"text-mute mt-3","children":"Procure o produto direto pelo nome, código ou medida:"}],["$","div",null,{"className":"mt-6 text-left","children":["$","$La",null,{}]}],["$","$Lb",null,{"href":"/catalogo/","className":"btn btn-navy mt-8","children":"Ir para o catálogo"}]]}],[]]}]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#053284"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Monte os materiais do seu próximo serviço · Doutor Frio"}],["$","meta","1",{"name":"description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}],["$","meta","2",{"name":"keywords","content":"loja de refrigeração Divinópolis,materiais para instalador de ar-condicionado,peças para ar-condicionado Divinópolis,ferramentas para refrigeração,tubo de cobre para ar-condicionado,gás refrigerante,instalação de ar-condicionado Divinópolis,manutenção de ar-condicionado Divinópolis,higienização de ar-condicionado"}],["$","link","3",{"rel":"canonical","href":"https://cyrosantos-ctrl.github.io/doutor-frio-site/montador/"}],["$","meta","4",{"property":"og:title","content":"Monte os materiais do seu próximo serviço · Doutor Frio"}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],"$L32"]}],"p":"$@33","v":null,"s":"$11"}},"u":"$@34","b":"IOIcIiLu0w2DYToge-7tz"}
+35:I[27201,["$3","$4","$5","$6"],"IconMark"]
+1a:null
+20:["$","meta","5",{"property":"og:description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}]
+21:["$","meta","6",{"property":"og:site_name","content":"Doutor Frio"}]
+22:["$","meta","7",{"property":"og:locale","content":"pt_BR"}]
+23:["$","meta","8",{"property":"og:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+24:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+25:["$","meta","10",{"property":"og:image:height","content":"630"}]
+26:["$","meta","11",{"property":"og:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+27:["$","meta","12",{"property":"og:type","content":"website"}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Monte os materiais do seu próximo serviço · Doutor Frio"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Escolha o tipo de serviço — instalação, higienização, manutenção, infraestrutura ou reparo — e separe os materiais do catálogo Doutor Frio para orçamento."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/doutor-frio-site/favicon.png"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/doutor-frio-site/favicon.png"}]
+31:["$","$L35","22",{}]
+32:["$","meta",null,{"name":"next-size-adjust","content":""}]
+11:300
+34:true
+11:C
+13:"$undefined"
+10:"$undefined"
+33:"$undefined"
+1b:"$undefined"

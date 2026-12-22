@@ -1,0 +1,6 @@
+:HL["/doutor-frio-site/_next/static/chunks/3zrlxldhp8ih9.css","style"]
+:HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"explorar-3d","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"instalador","h":96,"c":"$Q2"}]]
+0:{"b":"IOIcIiLu0w2DYToge-7tz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
