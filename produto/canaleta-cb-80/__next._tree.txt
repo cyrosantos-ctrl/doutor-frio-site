@@ -1,7 +1,7 @@
-:HL["/doutor-frio-site/_next/static/chunks/3_pcb9ci_j4gf.css","style"]
+:HL["/doutor-frio-site/_next/static/chunks/2ni7lhbpo28_-.css","style"]
 :HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doutor-frio-site/produtos/canaleta_cb80-900.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"canaleta-cb-80","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262208,"c":"$Q2"}]]
-0:{"b":"XEy0ZeGhGsH8FiuFpaRMd","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"gGvVw7uaQgT9ivA5kQ_ux","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
