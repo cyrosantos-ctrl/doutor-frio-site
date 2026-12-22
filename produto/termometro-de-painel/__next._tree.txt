@@ -1,7 +1,7 @@
-:HL["/doutor-frio-site/_next/static/chunks/1rh1zx5l9syf4.css","style"]
+:HL["/doutor-frio-site/_next/static/chunks/0hxv7q05gcxcg.css","style"]
 :HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doutor-frio-site/produtos/termo_painel-900.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"termometro-de-painel","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262240,"c":"$Q2"}]]
-0:{"b":"SJg4l5q9KdulD4O89y1Fj","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"7fCo1olGkasvQDUQEP_Mt","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
