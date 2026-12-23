@@ -1,7 +1,7 @@
-:HL["/doutor-frio-site/_next/static/chunks/02bi72nbk_fey.css","style"]
+:HL["/doutor-frio-site/_next/static/chunks/1zxx8vq_h0jhy.css","style"]
 :HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doutor-frio-site/produtos/amperimetro-900.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"alicate-amperimetro","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262240,"c":"$Q2"}]]
-0:{"b":"pYe3pj4H6PEzTzjHIDWIR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"9fe6--0BVC394Sz1IwnMg","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
