@@ -1,0 +1,59 @@
+1:"$Sreact.fragment"
+3:"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/doutor-frio-site/_next/static/chunks/01zvkeviz_nmh.js"
+5:"/doutor-frio-site/_next/static/chunks/33uw22c0g34rn.js"
+6:"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js"
+7:"/doutor-frio-site/_next/static/chunks/43j4luajb_glj.js"
+8:I[2971,["$3","$4","$5","$6","$7"],"default"]
+9:I[39756,["$3","$4","$5","$6","$7"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7"],"default"]
+b:I[70548,["$3","$4","$5","$6","$7"],"default"]
+c:I[22016,["$3","$4","$5","$6","$7"],""]
+d:I[13642,["$3","$4","$5","$6","$7"],"default"]
+e:I[89437,["$3","$4","$5","$6","$7"],"default"]
+f:I[13064,["$3","$4","$5","$6","$7"],"default"]
+10:I[52425,["$3","$4","$5","$6","$7"],"default"]
+17:"/doutor-frio-site/_next/static/chunks/13d22nt37-br9.js"
+18:I[67454,["$3","$4","$5","$6","$7","$17"],"default"]
+19:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$3","$4","$5","$6","$7"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$3","$4","$5","$6","$7"],"$1f"]
+:HL["/doutor-frio-site/_next/static/chunks/0xjs0u7g5o6qx.css","style"]
+2:T489,{"@context":"https://schema.org","@type":["Store","HVACBusiness"],"@id":"https://cyrosantos-ctrl.github.io/doutor-frio-site/#empresa","name":"Doutor Frio Ar Condicionado","url":"https://cyrosantos-ctrl.github.io/doutor-frio-site","logo":"https://cyrosantos-ctrl.github.io/doutor-frio-site/logo.png","image":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg","description":"Loja especializada em materiais, ferramentas, peças e acessórios para instaladores e técnicos de refrigeração e climatização. Serviços de instalação, manutenção e higienização de ar-condicionado.","address":{"@type":"PostalAddress","streetAddress":"Rua Goiás, 2212","addressLocality":"Divinópolis","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Divinópolis"},"sameAs":["https://www.instagram.com/doutorfrioarcondicionado/"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","name":"Comercial — Materiais (Major)","telephone":"+5537999814214","availableLanguage":"pt-BR"},{"@type":"ContactPoint","contactType":"customer service","name":"Serviços (Lucas)","telephone":"+5537999122450","availableLanguage":"pt-BR"}]}12:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"wrap max-w-2xl py-10","children":[["$","p",null,{"className":"eyebrow","children":"Etiqueta do equipamento"}],["$","h1",null,{"className":"h-display text-3xl md:text-4xl mt-2 text-navy","children":"Equipamento Doutor Frio"}],["$","$L18",null,{}]]}],[["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/13d22nt37-br9.js","async":true}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":"$@1c","v":null,"s":"$12"}}]]
+13:[["children",{"s":"equipamento","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doutor-frio-site/_next/static/chunks/0xjs0u7g5o6qx.css","precedence":"next"}],["$","script","script-0",{"src":"/doutor-frio-site/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/doutor-frio-site/_next/static/chunks/01zvkeviz_nmh.js","async":true}],["$","script","script-2",{"src":"/doutor-frio-site/_next/static/chunks/33uw22c0g34rn.js","async":true}],["$","script","script-3",{"src":"/doutor-frio-site/_next/static/chunks/2tbibk-nrb_x_.js","async":true}],["$","script","script-4",{"src":"/doutor-frio-site/_next/static/chunks/43j4luajb_glj.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"p8rHea_variable","children":["$","body",null,{"className":"min-h-dvh flex flex-col antialiased","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L8",null,{}],["$","main",null,{"id":"conteudo","className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","section",null,{"className":"wrap py-20 max-w-xl text-center","children":[["$","p",null,{"className":"eyebrow","children":"Página não encontrada"}],["$","h1",null,{"className":"h-display text-4xl mt-2 text-navy","children":"Esse endereço esfriou."}],["$","p",null,{"className":"text-mute mt-3","children":"Procure o produto direto pelo nome, código ou medida:"}],["$","div",null,{"className":"mt-6 text-left","children":["$","$Lb",null,{}]}],["$","$Lc",null,{"href":"/catalogo/","className":"btn btn-navy mt-8","children":"Ir para o catálogo"}]]}],[]]}]}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#053284"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Equipamento Doutor Frio · Doutor Frio"}],["$","meta","1",{"name":"description","content":"Atendimento pós-venda da Doutor Frio."}],["$","meta","2",{"name":"keywords","content":"loja de refrigeração Divinópolis,materiais para instalador de ar-condicionado,peças para ar-condicionado Divinópolis,ferramentas para refrigeração,tubo de cobre para ar-condicionado,gás refrigerante,instalação de ar-condicionado Divinópolis,manutenção de ar-condicionado Divinópolis,higienização de ar-condicionado"}],["$","meta","3",{"name":"referrer","content":"no-referrer"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","5",{"name":"googlebot","content":"noindex, nofollow"}],["$","link","6",{"rel":"canonical","href":"https://cyrosantos-ctrl.github.io/doutor-frio-site/equipamento/"}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],"$L34"]}],"p":"$@35","v":null,"s":"$12"}},"u":"$@36","b":"35O1NDmSGGun3XEWBnKEF"}
+37:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+1b:null
+21:["$","meta","7",{"property":"og:title","content":"Equipamento Doutor Frio · Doutor Frio"}]
+22:["$","meta","8",{"property":"og:description","content":"Atendimento pós-venda da Doutor Frio."}]
+23:["$","meta","9",{"property":"og:site_name","content":"Doutor Frio"}]
+24:["$","meta","10",{"property":"og:locale","content":"pt_BR"}]
+25:["$","meta","11",{"property":"og:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+26:["$","meta","12",{"property":"og:image:width","content":"1200"}]
+27:["$","meta","13",{"property":"og:image:height","content":"630"}]
+28:["$","meta","14",{"property":"og:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+29:["$","meta","15",{"property":"og:type","content":"website"}]
+2a:["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","17",{"name":"twitter:title","content":"Equipamento Doutor Frio · Doutor Frio"}]
+2c:["$","meta","18",{"name":"twitter:description","content":"Atendimento pós-venda da Doutor Frio."}]
+2d:["$","meta","19",{"name":"twitter:image","content":"https://cyrosantos-ctrl.github.io/doutor-frio-site/og.jpg"}]
+2e:["$","meta","20",{"name":"twitter:image:alt","content":"Doutor Frio — tudo que o instalador precisa, em um só lugar"}]
+2f:["$","meta","21",{"name":"twitter:image:width","content":"1200"}]
+30:["$","meta","22",{"name":"twitter:image:height","content":"630"}]
+31:["$","link","23",{"rel":"icon","href":"/doutor-frio-site/favicon.png"}]
+32:["$","link","24",{"rel":"apple-touch-icon","href":"/doutor-frio-site/favicon.png"}]
+33:["$","$L37","25",{}]
+34:["$","meta",null,{"name":"next-size-adjust","content":""}]
+12:300
+36:true
+12:C
+14:"$undefined"
+11:"$undefined"
+35:"$undefined"
+1c:"$undefined"
