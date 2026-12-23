@@ -1,4 +1,4 @@
-:HL["/doutor-frio-site/_next/static/chunks/3qqg__0zgopvn.css","style"]
+:HL["/doutor-frio-site/_next/static/chunks/2y89tf5co_-dp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"kDsVEtg63JRP15EM_UHc0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yiku_qpcO3HeGV9NuksO0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
