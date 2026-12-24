@@ -2,4 +2,4 @@
 :HL["/doutor-frio-site/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"acompanhar","h":96,"c":"$Q2"}]]
-0:{"b":"k6GXNWAkSTrVTFrGFHFx1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LIOdvgMBSprq98Ruk9gq2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

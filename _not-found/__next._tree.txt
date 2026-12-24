@@ -1,4 +1,4 @@
 :HL["/doutor-frio-site/_next/static/chunks/438shrl7xvoxf.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"k6GXNWAkSTrVTFrGFHFx1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LIOdvgMBSprq98Ruk9gq2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
