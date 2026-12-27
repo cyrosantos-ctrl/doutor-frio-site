@@ -39,3 +39,28 @@
   main a[href*="instagram.com/doutorfrioarcondicionado"] { min-width: 0; overflow-wrap: anywhere; font-size: .875rem; }
   main p.text-xs.text-mute.truncate { white-space: normal; overflow-wrap: anywhere; }
 }
+
+/* Mantém o conteúdo legível após girar o telefone ou mudar o tamanho do texto. */
+@media screen {
+  main h1.h-display { overflow-wrap: anywhere; }
+  main a.card[href*="/catalogo/"] > span { min-width: 0; overflow-wrap: anywhere; }
+  main a.card[href*="/catalogo/"] > span.grid { grid-template-columns: minmax(0,1fr); }
+  main a.card[href*="/catalogo/"] > span.grid > img { min-width: 0; max-width: 100%; }
+  footer a.btn[href*="instagram.com/"] { flex-wrap: wrap; padding-inline: .5rem; }
+}
+@media screen and (max-width: 639px) {
+  main h1.h-display .whitespace-nowrap { white-space: normal; overflow-wrap: anywhere; }
+  a[data-area] { min-width: 0; overflow-wrap: anywhere; }
+  [data-testid="menu-botao"], [data-testid="trocar-area"] { display: inline-flex; align-items: center; justify-content: center; }
+  [data-testid="trocar-area"] { min-height: 32px; }
+}
+@media screen and (orientation: landscape) and (max-height: 480px) {
+  [data-testid="consultor-acoes"] { position: static; }
+  [data-testid="orcamento-servico"] :is(input, select, textarea) { scroll-margin-bottom: 1rem; }
+}
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  footer > .wrap.grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
+}
+@media screen and (max-width: 430px) {
+  a[data-area] [data-testid="area-botao"] { min-height: 3.75rem !important; }
+}
