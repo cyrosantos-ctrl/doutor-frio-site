@@ -64,3 +64,30 @@
 @media screen and (max-width: 430px) {
   a[data-area] [data-testid="area-botao"] { min-height: 3.75rem !important; }
 }
+
+@media screen {
+ [data-testid="orcamento-servico"] :is(label,legend,p).text-sm,
+ [data-testid="calc"] :is(label,legend,p).text-sm,
+ [data-testid="motivos"] button {font-size:1rem;line-height:1.45}
+ [data-testid="orcamento-servico"] :is(p,span).text-xs,
+ main article p.text-xs {font-size:.875rem;line-height:1.45}
+ [data-testid="motivos"] button {padding-block:.625rem}
+ [data-testid="motivos"] button[aria-pressed="true"] {outline:2px solid #056592;outline-offset:1px}
+ [data-testid="consultor-continuar"] {font-size:1rem;min-height:50px}
+ [data-testid="consultor-passo"] {font-weight:750;font-size:.9375rem}
+ [data-testid="calc"] input[type=checkbox] {width:1.5rem;height:1.5rem;flex-shrink:0}
+ main article button {min-height:44px}
+ [data-testid="ambientes"] button,[data-testid="ambientes-orcamento"] button {font-size:.875rem}
+}
+@media screen and (max-width: 410px) {
+ [data-testid="ambientes"],[data-testid="ambientes-orcamento"] {grid-template-columns:repeat(2,minmax(0,1fr))}
+ :is([data-testid="ambientes"],[data-testid="ambientes-orcamento"]) button {display:flex;align-items:center;gap:.375rem;text-align:left;padding:.25rem}
+ :is([data-testid="ambientes"],[data-testid="ambientes-orcamento"]) button > span:first-child {width:36%;flex-shrink:0}
+}
+@media screen and (max-width: 359px) {
+ [data-testid="motivos"] {grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (max-width: 359px) {
+ main article :is(h3,p,a,button) {overflow-wrap:anywhere; min-width:0}
+ main .grid:has(> article.card), main .grid:has(> li > article.card) {grid-template-columns:minmax(0,1fr)}
+}
